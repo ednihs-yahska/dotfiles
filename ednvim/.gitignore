@@ -1,0 +1,16 @@
+# If you accidentally include these
+*.log
+*.cache
+
+# If you decide to put local/share under here for some reason
+local/
+share/
+state/
+cache/
+
+# Backup, swap, undo, sessions
+swap/
+backup/
+undo/
+session/
+
